@@ -7,9 +7,6 @@ else:
     a=10
     b=20
 
-print("enter the 2 numbers:")
-a=int(input("enter first number:"))
-b=int(input("enter second number:"))
 
 temp=a
 a=b
