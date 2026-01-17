@@ -6,6 +6,8 @@ if len(sys.argv)==3:
 else:
     a=10
     b=20
+print("before swap a=",a)
+print("before swap b=",b)
 
 
 temp=a
